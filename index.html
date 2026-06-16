@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haji Khusus Ventour — Siapkan Haji Anda, Lebih Terencana</title>
+<meta name="description" content="Program Haji Khusus Ventour dengan nomor porsi resmi Kemenag dan pendampingan penuh sejak 2017. Berangkat tanpa antrian puluhan tahun. DP mulai Rp 5 Juta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1A2620;
+    --green:#0E3D2E;
+    --green-deep:#0A2A20;
+    --gold:#B68C3C;
+    --gold-soft:#D9BE7E;
+    --cream:#FAF6EE;
+    --cream-2:#F4ECDD;
+    --white:#FFFFFF;
+    --muted:#6F6A5C;
+    --line:rgba(26,38,32,.10);
+    --line-dark:rgba(217,190,126,.22);
+    --shadow-sm:0 4px 18px -10px rgba(14,61,46,.25);
+    --shadow:0 22px 50px -28px rgba(14,61,46,.40);
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.01em}
+  h1{font-size:clamp(2.3rem,5vw,3.6rem)}
+  h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+  h3{font-size:clamp(1.15rem,2vw,1.45rem)}
+  p{font-size:1.02rem}
+  .gold{color:var(--gold)}
+  .eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:inline-block}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:var(--sans);font-weight:600;font-size:.98rem;padding:.95rem 1.5rem;border-radius:12px;border:none;cursor:pointer;text-decoration:none;transition:transform .22s ease,box-shadow .22s ease,background .22s ease;white-space:nowrap}
+  .btn-green{background:var(--green);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-green:hover{transform:translateY(-2px);background:var(--green-deep)}
+  .btn-gold{background:var(--gold);color:#2a1f08;box-shadow:0 10px 26px -12px rgba(182,140,60,.7)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(182,140,60,.85)}
+  .btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+  .wa{width:19px;height:19px;flex:0 0 auto}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;max-width:1140px;margin:0 auto;gap:16px}
+  .logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+  .logo-mark{width:34px;height:34px;flex:0 0 auto}
+  .logo-txt{font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--ink);line-height:1;letter-spacing:.02em}
+  .logo-sub{font-size:.58rem;letter-spacing:.28em;color:var(--gold);font-family:var(--sans);font-weight:600;text-transform:uppercase;margin-top:3px}
+  .pihk-badge{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow-sm)}
+  .pihk-badge .ic{width:26px;height:26px;flex:0 0 auto}
+  .pihk-badge .t{font-size:.74rem;font-weight:700;color:var(--green);line-height:1.25}
+  .pihk-badge .s{font-size:.66rem;color:var(--muted);line-height:1.25}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;gap:0}
+  .hero-left{padding:70px 0 60px;padding-right:48px;display:flex;flex-direction:column;justify-content:center}
+  .hero-left h1{margin-bottom:0}
+  .hero-left h1 .l2{color:var(--gold);display:block}
+  .hero-left .lead{color:var(--muted);font-size:1.12rem;margin:20px 0 30px;max-width:46ch}
+  .hero-cta{display:flex;gap:13px;flex-wrap:wrap}
+  .trust-row{display:flex;gap:14px 30px;flex-wrap:wrap;margin-top:38px;padding-top:30px;border-top:1px solid var(--line)}
+  .trust-item{display:flex;align-items:center;gap:11px}
+  .trust-item .ti-ic{width:30px;height:30px;flex:0 0 auto;color:var(--green)}
+  .trust-item .ti-t{font-size:.86rem;font-weight:700;color:var(--ink);line-height:1.2}
+  .trust-item .ti-s{font-size:.74rem;color:var(--muted);line-height:1.2}
+  .hero-right{position:relative;min-height:520px;border-radius:0 0 0 32px;overflow:hidden;background:
+      linear-gradient(180deg,rgba(14,61,46,.05),rgba(14,61,46,.35)),
+      linear-gradient(120deg,#caa86a 0%,#b88b4e 30%,#5d6f56 70%,#2a3a30 100%);}
+  .hero-right img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+  /* dome fallback (shows behind/if no image) */
+  .hero-dome{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);width:60%;opacity:.5}
+
+  /* sections */
+  section{padding:84px 0}
+  .center{text-align:center}
+  .sec-head{max-width:62ch;margin:0 auto;text-align:center}
+  .sec-head .eyebrow{margin-bottom:12px}
+
+  /* tension */
+  .tension{background:var(--white)}
+  .tension h2{margin-bottom:8px}
+  .tension .sub{color:var(--muted);font-size:1.05rem}
+  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin:52px auto 0;max-width:980px}
+  .reason{text-align:center;position:relative}
+  .reason .r-ic{width:52px;height:52px;color:var(--gold);margin:0 auto 18px}
+  .reason h3{font-size:1.18rem;margin-bottom:10px}
+  .reason p{color:var(--muted);font-size:.95rem}
+  .reason:not(:last-child)::after{content:"";position:absolute;right:-17px;top:14%;height:72%;width:1px;background:var(--line)}
+  .soft-pill{display:block;max-width:640px;margin:48px auto 0;text-align:center;background:var(--cream-2);border-radius:16px;padding:20px 28px;font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--green)}
+
+  /* packages */
+  .pkg{background:var(--cream)}
+  .pkg .sec-head h2{font-weight:500}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px;align-items:stretch}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 26px;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);position:relative}
+  .card.featured{border-color:var(--gold);box-shadow:var(--shadow)}
+  .badge{align-self:center;font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:18px}
+  .badge.start{background:var(--green);color:#fff}
+  .badge.rec{background:#155c45;color:var(--gold-soft)}
+  .badge.exc{background:var(--gold);color:#2a1f08}
+  .card h3{text-align:center;font-size:1.5rem;margin-bottom:14px}
+  .price{text-align:center;font-family:var(--serif);font-size:2.6rem;color:var(--ink);line-height:1;margin-bottom:6px}
+  .price .cur{font-size:1rem;color:var(--muted);vertical-align:middle;margin-right:6px;font-family:var(--sans);font-weight:600}
+  .price-note{text-align:center;font-size:.82rem;color:var(--muted);margin-bottom:22px}
+  .plist{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:26px;flex:1}
+  .plist li{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;color:var(--ink)}
+  .plist .ck{color:var(--gold);flex:0 0 auto;margin-top:3px}
+  .card .btn{width:100%}
+  .pkg-note{text-align:center;font-size:.82rem;color:var(--muted);margin-top:24px}
+
+  /* included strip */
+  .incl{background:#fff;border:1px solid var(--line);border-radius:20px;margin-top:38px;padding:26px 30px;display:flex;align-items:center;gap:24px;box-shadow:var(--shadow-sm)}
+  .incl-lbl{font-family:var(--serif);font-size:1.15rem;color:var(--ink);flex:0 0 130px;line-height:1.25}
+  .incl-items{display:grid;grid-template-columns:repeat(7,1fr);gap:16px;flex:1}
+  .incl-item{text-align:center}
+  .incl-item .ii-ic{width:30px;height:30px;color:var(--gold);margin:0 auto 8px}
+  .incl-item .ii-t{font-size:.72rem;color:var(--muted);line-height:1.3}
+
+  /* trust dark */
+  .trust-sec{background:var(--green-deep);color:#fff;position:relative;overflow:hidden}
+  .trust-sec::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 85% 20%,rgba(182,140,60,.16),transparent 55%)}
+  .trust-sec .wrap{position:relative;z-index:2}
+  .trust-sec h2{text-align:center;color:#fff;margin-bottom:48px}
+  .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .pillar{text-align:center;position:relative}
+  .pillar .p-ic{width:40px;height:40px;color:var(--gold-soft);margin:0 auto 16px}
+  .pillar .p-num{font-family:var(--serif);font-size:1.9rem;color:var(--gold-soft);line-height:1;margin-bottom:8px}
+  .pillar .p-t{font-size:.9rem;color:rgba(255,255,255,.82);line-height:1.4}
+  .pillar:not(:last-child)::after{content:"";position:absolute;right:-12px;top:18%;height:64%;width:1px;background:var(--line-dark)}
+
+  /* lead form */
+  .lead-sec{background:var(--white)}
+  .lead-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+  .lead-left h2{margin-bottom:14px}
+  .lead-left h2 .gold{display:block}
+  .lead-left p{color:var(--muted)}
+  .form-card{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow-sm)}
+  .field{margin-bottom:14px;position:relative}
+  .field .fic{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+  .field input{width:100%;padding:14px 16px 14px 44px;border:1.5px solid var(--line);border-radius:12px;font-family:var(--sans);font-size:1rem;background:#fff;transition:border .2s}
+  .field input:focus{outline:none;border-color:var(--gold)}
+  .form-card .btn{width:100%;font-size:1.02rem;padding:1rem}
+  .micro{display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap;margin-top:16px;font-size:.82rem;color:var(--muted)}
+  .micro span{display:inline-flex;align-items:center;gap:6px}
+  .micro .mck{color:var(--gold)}
+
+  /* faq */
+  .faq{background:var(--cream)}
+  .faq h2{text-align:center;margin-bottom:8px}
+  .acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin-top:42px;max-width:1000px;margin-left:auto;margin-right:auto}
+  .acc-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;height:fit-content}
+  .acc-q{width:100%;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--sans);font-weight:600;font-size:.98rem;color:var(--ink);padding:18px 46px 18px 20px;position:relative}
+  .acc-q::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:translateY(-65%) rotate(45deg);transition:transform .3s}
+  .acc-item.open .acc-q::after{transform:translateY(-30%) rotate(-135deg)}
+  .acc-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .acc-a p{padding:0 20px 20px;color:var(--muted);font-size:.92rem}
+
+  /* closing */
+  .closing{background:var(--green-deep);color:#fff;text-align:center;position:relative;overflow:hidden}
+  .closing::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 50% 0%,rgba(182,140,60,.16),transparent 60%)}
+  .closing .bg-img{position:absolute;inset:0;opacity:.16;object-fit:cover;width:100%;height:100%}
+  .closing .wrap{position:relative;z-index:2}
+  .closing .crescent{width:46px;margin:0 auto 22px;opacity:.9}
+  .closing h2{color:#fff;max-width:20ch;margin:0 auto}
+  .closing h2 .gold{display:block}
+  .closing .lead{color:rgba(255,255,255,.82);margin:20px auto 30px;max-width:48ch;font-size:1.08rem}
+
+  /* footer */
+  footer{background:var(--ink);color:rgba(255,255,255,.6);padding:46px 0;font-size:.86rem}
+  .foot-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+  .foot-logo{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--gold-soft)}
+  .disclaimer{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;line-height:1.7;font-size:.78rem;color:rgba(255,255,255,.45)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* responsive */
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-left{padding:54px 0 40px;padding-right:0}
+    .hero-right{min-height:340px;border-radius:24px;margin-bottom:8px;order:-1}
+    .incl{flex-direction:column;align-items:stretch}
+    .incl-lbl{text-align:center;flex:none}
+    .incl-items{grid-template-columns:repeat(4,1fr);gap:18px}
+    .lead-grid{grid-template-columns:1fr;gap:30px}
+  }
+  @media(max-width:720px){
+    section{padding:60px 0}
+    .pihk-badge .txt{display:none}
+    .reasons,.cards,.pillars,.acc-grid{grid-template-columns:1fr}
+    .reason:not(:last-child)::after,.pillar:not(:last-child)::after{display:none}
+    .pillars{gap:34px}
+    .incl-items{grid-template-columns:repeat(3,1fr)}
+    .hero-cta .btn{flex:1}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}.btn:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="hdr">
+    <a href="#" class="logo">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M6 8l14 24L34 8" stroke="#B68C3C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M14 8l6 10 6-10" stroke="#0E3D2E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <div class="logo-txt">VENTOUR</div>
+        <div class="logo-sub">Haji &amp; Umroh</div>
+      </div>
+    </a>
+    <div class="pihk-badge">
+      <svg class="ic" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <circle cx="16" cy="16" r="14" fill="#0E3D2E"/>
+        <path d="M10 16.5l4 4 8-9" stroke="#D9BE7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="txt">
+        <div class="t">PIHK Resmi Kemenag</div>
+        <div class="s">No. 02110009216870002</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <h1>Siapkan Haji Anda,<span class="l2">Lebih Terencana.</span></h1>
+        <p class="lead">Program Haji Khusus dengan nomor porsi resmi Kemenag dan pendampingan penuh sejak 2017.</p>
+        <div class="hero-cta">
+          <a href="#daftar" class="btn btn-green">
+            <svg class="wa" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+            Konsultasi Gratis via WhatsApp
+          </a>
+          <a href="#paket" class="btn btn-outline">Lihat Paket</a>
+        </div>
+        <div class="trust-row">
+          <div class="trust-item">
+            <svg class="ti-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+            <div><div class="ti-t">Sejak 2017</div><div class="ti-s">Melayani Jamaah</div></div>
+          </div>
+          <div class="trust-item">
+            <svg class="ti-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="ti-t">PIHK Resmi Kemenag</div><div class="ti-s">No. 02110009216870002</div></div>
+          </div>
+          <div class="trust-item">
+            <svg class="ti-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5M15.5 14c2.5.2 5.5 1.7 5.5 5" stroke-linecap="round"/></svg>
+            <div><div class="ti-t">Ribuan Jamaah Umroh</div><div class="ti-s">Telah Dibimbing</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <!-- GANTI src di bawah dengan foto hero Anda (mis. hero.jpg). Jika file tidak ada, gradient + ilustrasi kubah tampil sebagai fallback. -->
+        <img src="hero.jpg" alt="Jamaah memandang Ka'bah di Masjidil Haram" onerror="this.style.display='none'">
+        <svg class="hero-dome" viewBox="0 0 200 120" fill="none" aria-hidden="true">
+          <g stroke="#FAF6EE" stroke-width="1.5" opacity=".85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M40 120V70M30 70h20M64 120V62c0-22 16-34 36-34s36 12 36 34v58M150 120V70M140 70h20"/>
+            <path d="M100 28V14M100 14c-4 0-7-2-7-6s3-6 7-6c-2 0-4 2-4 6s2 6 4 6z"/>
+            <circle cx="40" cy="58" r="2.4" fill="#FAF6EE" stroke="none"/>
+            <circle cx="160" cy="58" r="2.4" fill="#FAF6EE" stroke="none"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TENSION ============ -->
+<section class="tension">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Niat sudah ada, tapi sering tertunda…</h2>
+      <p class="sub">Bukan karena tidak mampu, tapi karena:</p>
+    </div>
+    <div class="reasons">
+      <div class="reason reveal">
+        <svg class="r-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="18"/><path d="M24 14v10l7 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Menunggu waktu yang tepat</h3>
+        <p>Selalu ada hal lain yang didahulukan.</p>
+      </div>
+      <div class="reason reveal">
+        <svg class="r-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="18"/><path d="M19 19c0-3 2.5-5 5-5s5 2 5 5-2 4-4 5.5V28" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="34" r="1.4" fill="currentColor" stroke="none"/></svg>
+        <h3>Bingung memulai proses</h3>
+        <p>Tidak tahu harus mulai dari mana.</p>
+      </div>
+      <div class="reason reveal">
+        <svg class="r-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26l7-7 6 5 5-5 5 5 8-8M6 26l6 6 4-4M30 16l8 8M24 19l5 5"/></svg>
+        <h3>Belum menemukan travel yang dipercaya</h3>
+        <p>Ingin aman, resmi, dan pendampingan jelas.</p>
+      </div>
+    </div>
+    <div class="soft-pill reveal">Kami hadir untuk membantu Anda memulainya dengan langkah yang tepat.</div>
+  </div>
+</section>
+
+<!-- ============ PACKAGES ============ -->
+<section class="pkg" id="paket">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Pilih <span class="gold">langkah yang tepat</span> untuk perjalanan Haji Anda</h2>
+    </div>
+    <div class="cards">
+      <!-- Entry: Nomor Porsi -->
+      <div class="card reveal">
+        <span class="badge start">Langkah Awal</span>
+        <h3>Mulai Nomor Porsi</h3>
+        <div class="price"><span class="cur">USD</span>4.000</div>
+        <div class="price-note">Langkah pertama mengamankan keberangkatan</div>
+        <ul class="plist">
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Nomor Porsi Resmi Kemenag</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Langkah awal Haji Khusus</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> DP Mulai Rp 5 Juta</li>
+        </ul>
+        <button class="btn btn-green" data-wa="Mulai Nomor Porsi (USD 4.000)">
+          <svg class="wa" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2z"/></svg>
+          Konsultasikan Porsi Saya
+        </button>
+      </div>
+
+      <!-- Proven Plus -->
+      <div class="card featured reveal">
+        <span class="badge rec">Rekomendasi</span>
+        <h3>Haji Proven Plus</h3>
+        <div class="price"><span class="cur">USD</span>11.900</div>
+        <div class="price-note">per jamaah · paket Quad (berempat)</div>
+        <ul class="plist">
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Mekkah: Le Meridien Tower</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Madinah: Concorde Dar Al Khair</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Arafah &amp; Mina: Tenda Haji Khusus</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Transit: Apartemen</li>
+        </ul>
+        <button class="btn btn-green" data-wa="Haji Proven Plus (USD 11.900)">
+          <svg class="wa" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2z"/></svg>
+          Lihat Detail Proven Plus
+        </button>
+      </div>
+
+      <!-- VIP Plus -->
+      <div class="card reveal">
+        <span class="badge exc">Exclusive</span>
+        <h3>Haji VIP Plus</h3>
+        <div class="price"><span class="cur">USD</span>13.900</div>
+        <div class="price-note">per jamaah · paket Quad (berempat)</div>
+        <ul class="plist">
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Mekkah: Pullman Zamzam</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Madinah: Al Haram Al Eiman</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Arafah &amp; Mina: Tenda Haji Khusus</li>
+          <li><svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Transit: Apartemen</li>
+        </ul>
+        <button class="btn btn-gold" data-wa="Haji VIP Plus (USD 13.900)">
+          <svg class="wa" viewBox="0 0 24 24" fill="#2a1f08" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2z"/></svg>
+          Lihat Detail VIP Plus
+        </button>
+      </div>
+    </div>
+    <p class="pkg-note">*Harga dalam USD. Dapat berubah mengikuti regulasi Kemenag di tahun keberangkatan.</p>
+
+    <!-- included -->
+    <div class="incl reveal">
+      <div class="incl-lbl">Semua paket sudah termasuk:</div>
+      <div class="incl-items">
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="7" y="4" width="18" height="24" rx="2"/><circle cx="16" cy="13" r="3"/><path d="M11 21h10" stroke-linecap="round"/></svg><div class="ii-t">Visa Haji Plus</div></div>
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18l22-7-3 8-12 3-2 5-2-6z"/></svg><div class="ii-t">Tiket Pesawat PP</div></div>
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="7" y="5" width="18" height="22" rx="1.5"/><path d="M12 10h2M18 10h2M12 15h2M18 15h2M12 20h2M18 20h2" stroke-linecap="round"/></svg><div class="ii-t">Hotel Bintang 4/5 Setaraf</div></div>
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5L4 26h24L16 5zM16 5v21"/></svg><div class="ii-t">Tenda Arafah &amp; Mina</div></div>
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M9 5v9a3 3 0 006 0V5M12 5v22M22 5c-2 0-3 3-3 7s1 5 3 5v10"/></svg><div class="ii-t">Konsumsi (Makan)</div></div>
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-3-2.5-7-2.5-10-1v16c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1V7c-3-1.5-7-1.5-10 1zM16 8v17"/></svg><div class="ii-t">Bimbingan Manasik</div></div>
+        <div class="incl-item"><svg class="ii-ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="16" rx="2"/><path d="M6 14h20M11 22v3M21 22v3"/><circle cx="11" cy="18" r="1.2" fill="currentColor" stroke="none"/><circle cx="21" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg><div class="ii-t">Transportasi Mekkah &amp; Madinah</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST DARK ============ -->
+<section class="trust-sec">
+  <div class="wrap">
+    <h2 class="reveal">Mengapa jamaah memilih <span class="gold">Ventour</span>?</h2>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <svg class="p-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+        <div class="p-num">2017</div>
+        <div class="p-t">Melayani jamaah sejak 2017</div>
+      </div>
+      <div class="pillar reveal">
+        <svg class="p-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5M15.5 14c2.5.2 5.5 1.7 5.5 5" stroke-linecap="round"/></svg>
+        <div class="p-num">Ribuan+</div>
+        <div class="p-t">Jamaah umroh telah dibimbing</div>
+      </div>
+      <div class="pillar reveal">
+        <svg class="p-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="p-num">PIHK Resmi</div>
+        <div class="p-t">Kementerian Agama<br>No. 02110009216870002</div>
+      </div>
+      <div class="pillar reveal">
+        <svg class="p-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 13a8 8 0 0116 0M4 13v4a2 2 0 002 2h1v-6H6a2 2 0 00-2 2zM20 13v4a2 2 0 01-2 2h-1v-6h1a2 2 0 012 2z"/></svg>
+        <div class="p-num">Pendampingan Penuh</div>
+        <div class="p-t">Sebelum, selama, hingga pulang dari Tanah Suci</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEAD FORM ============ -->
+<section class="lead-sec" id="daftar">
+  <div class="wrap">
+    <div class="lead-grid">
+      <div class="lead-left reveal">
+        <h2>Konsultasi gratis,<span class="gold">tanpa komitmen.</span></h2>
+        <p>Isi data Anda, tim kami akan menghubungi dan memberikan informasi terbaik untuk Anda.</p>
+      </div>
+      <div class="form-card reveal">
+        <div class="field">
+          <svg class="fic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7" stroke-linecap="round"/></svg>
+          <input type="text" id="nama" placeholder="Nama Lengkap" autocomplete="name">
+        </div>
+        <div class="field">
+          <svg class="fic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+          <input type="tel" id="hp" placeholder="Nomor WhatsApp" autocomplete="tel">
+        </div>
+        <button class="btn btn-gold" id="submitBtn">
+          <svg class="wa" viewBox="0 0 24 24" fill="#2a1f08" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+          Hubungi Konsultan Haji Saya
+        </button>
+        <div class="micro">
+          <span><svg class="mck" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Gratis</span>
+          <span><svg class="mck" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Tanpa tekanan</span>
+          <span><svg class="mck" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Tanpa kewajiban daftar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="wrap">
+    <h2 class="reveal">Pertanyaan yang <span class="gold">sering diajukan</span></h2>
+    <div class="acc-grid">
+      <div class="acc-item reveal">
+        <button class="acc-q">Apa bedanya Haji Khusus dengan Haji Reguler?</button>
+        <div class="acc-a"><p>Keduanya sah dan resmi. Bedanya pada masa tunggu dan fasilitas: haji reguler antriannya bisa puluhan tahun, sementara Haji Khusus (lewat kuota PIHK) memungkinkan keberangkatan jauh lebih cepat, dengan hotel dan layanan yang lebih dekat ke Masjidil Haram dan Nabawi.</p></div>
+      </div>
+      <div class="acc-item reveal">
+        <button class="acc-q">Berapa lama estimasi dari nomor porsi hingga berangkat?</button>
+        <div class="acc-a"><p>Masa tunggu Haji Khusus jauh lebih singkat dibanding reguler, namun tetap mengikuti regulasi dan kuota Kemenag setiap tahunnya. Estimasi paling akurat untuk situasi Anda akan kami jelaskan langsung saat konsultasi.</p></div>
+      </div>
+      <div class="acc-item reveal">
+        <button class="acc-q">Apakah program ini resmi &amp; terdaftar di Kemenag?</button>
+        <div class="acc-a"><p>Ya. Ventour dikelola oleh PT Ventura Semesta Wisata, penyelenggara berizin PIHK No. 02110009216870002, dan telah melayani jamaah umroh sejak 2017.</p></div>
+      </div>
+      <div class="acc-item reveal">
+        <button class="acc-q">Bagaimana jika saya belum siap dananya sekarang?</button>
+        <div class="acc-a"><p>Anda tidak perlu menyiapkan dana penuh untuk memulai. Keberangkatan bisa diamankan dengan DP mulai Rp 5 Juta, lalu sisanya disiapkan bertahap. Skema ini bisa kami bahas sesuai kondisi Anda saat konsultasi.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSING (soft) ============ -->
+<section class="closing">
+  <img class="bg-img" src="closing.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'">
+  <div class="wrap">
+    <svg class="crescent" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M28 6a16 16 0 1 0 0 28A13 13 0 0 1 28 6z" stroke="#D9BE7E" stroke-width="1.6"/></svg>
+    <h2>Panggilan itu sudah lama terasa.<span class="gold">Mungkin ini waktunya menjawab.</span></h2>
+    <p class="lead">Tak ada salahnya memulai dari satu obrolan. Tanpa keharusan, tanpa biaya — sekadar mencari tahu apakah jalan ini terbuka untuk Anda.</p>
+    <a href="#daftar" class="btn btn-gold">
+      <svg class="wa" viewBox="0 0 24 24" fill="#2a1f08" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+      Mulai Langkah Pertama via WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-logo">VENTOUR</div>
+        <div style="margin-top:5px">PT Ventura Semesta Wisata · Haji &amp; Umroh</div>
+      </div>
+      <div style="font-size:.82rem">PIHK Resmi Kemenag · No. 02110009216870002</div>
+    </div>
+    <div class="disclaimer">Harga paket mengacu pada tahun berjalan dan dapat berubah menyesuaikan regulasi Kementerian Agama serta kondisi di tahun keberangkatan. Informasi pada halaman ini bersifat penawaran awal; rincian final akan dikonfirmasi oleh tim Ventour sebelum keputusan pemesanan.</div>
+  </div>
+</footer>
+
+<script>
+  /* ===== KONFIGURASI ===== */
+  /* Ganti dengan nomor WhatsApp bisnis Ventour. Format internasional tanpa "+" atau "0" depan. */
+  const WA_NUMBER = "62XXXXXXXXXXX";
+
+  function openWA(message){
+    const url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+  }
+
+  /* Form utama */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    const nama = document.getElementById('nama').value.trim();
+    const hp = document.getElementById('hp').value.trim();
+    if(!nama || !hp){ alert('Mohon isi nama dan nomor WhatsApp terlebih dahulu.'); return; }
+    openWA("Assalamualaikum, saya " + nama + " (" + hp + "). Saya tertarik dengan program Haji Khusus Ventour dan ingin konsultasi lebih lanjut.");
+  });
+
+  /* Tombol paket -> WA dengan konteks paket */
+  document.querySelectorAll('[data-wa]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openWA("Assalamualaikum, saya ingin konsultasi mengenai paket " + btn.getAttribute('data-wa') + " dari Ventour.");
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.acc-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const item = btn.parentElement;
+      const ans = item.querySelector('.acc-a');
+      const open = item.classList.contains('open');
+      if(open){ item.classList.remove('open'); ans.style.maxHeight = null; }
+      else { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+    });
+  });
+
+  /* Scroll reveal */
+  const obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
+</script>
+</body>
+</html>
